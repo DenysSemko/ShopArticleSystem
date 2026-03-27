@@ -1,0 +1,17 @@
+/Users/denys.semko/Desktop/ShopArticleSystem/src/ShopArticleSystem.Application/bin/Debug/net10.0/ShopArticleSystem.Application.deps.json
+/Users/denys.semko/Desktop/ShopArticleSystem/src/ShopArticleSystem.Application/bin/Debug/net10.0/ShopArticleSystem.Application.dll
+/Users/denys.semko/Desktop/ShopArticleSystem/src/ShopArticleSystem.Application/bin/Debug/net10.0/ShopArticleSystem.Application.pdb
+/Users/denys.semko/Desktop/ShopArticleSystem/src/ShopArticleSystem.Application/bin/Debug/net10.0/ShopArticleSystem.Domain.dll
+/Users/denys.semko/Desktop/ShopArticleSystem/src/ShopArticleSystem.Application/bin/Debug/net10.0/ShopArticleSystem.SharedKernel.dll
+/Users/denys.semko/Desktop/ShopArticleSystem/src/ShopArticleSystem.Application/bin/Debug/net10.0/ShopArticleSystem.Domain.pdb
+/Users/denys.semko/Desktop/ShopArticleSystem/src/ShopArticleSystem.Application/bin/Debug/net10.0/ShopArticleSystem.SharedKernel.pdb
+/Users/denys.semko/Desktop/ShopArticleSystem/src/ShopArticleSystem.Application/obj/Debug/net10.0/ShopArticleSystem.Application.csproj.AssemblyReference.cache
+/Users/denys.semko/Desktop/ShopArticleSystem/src/ShopArticleSystem.Application/obj/Debug/net10.0/ShopArticleSystem.Application.GeneratedMSBuildEditorConfig.editorconfig
+/Users/denys.semko/Desktop/ShopArticleSystem/src/ShopArticleSystem.Application/obj/Debug/net10.0/ShopArticleSystem.Application.AssemblyInfoInputs.cache
+/Users/denys.semko/Desktop/ShopArticleSystem/src/ShopArticleSystem.Application/obj/Debug/net10.0/ShopArticleSystem.Application.AssemblyInfo.cs
+/Users/denys.semko/Desktop/ShopArticleSystem/src/ShopArticleSystem.Application/obj/Debug/net10.0/ShopArticleSystem.Application.csproj.CoreCompileInputs.cache
+/Users/denys.semko/Desktop/ShopArticleSystem/src/ShopArticleSystem.Application/obj/Debug/net10.0/ShopArti.77E4FF13.Up2Date
+/Users/denys.semko/Desktop/ShopArticleSystem/src/ShopArticleSystem.Application/obj/Debug/net10.0/ShopArticleSystem.Application.dll
+/Users/denys.semko/Desktop/ShopArticleSystem/src/ShopArticleSystem.Application/obj/Debug/net10.0/refint/ShopArticleSystem.Application.dll
+/Users/denys.semko/Desktop/ShopArticleSystem/src/ShopArticleSystem.Application/obj/Debug/net10.0/ShopArticleSystem.Application.pdb
+/Users/denys.semko/Desktop/ShopArticleSystem/src/ShopArticleSystem.Application/obj/Debug/net10.0/ref/ShopArticleSystem.Application.dll

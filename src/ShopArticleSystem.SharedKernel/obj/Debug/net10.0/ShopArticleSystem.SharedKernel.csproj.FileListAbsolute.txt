@@ -1,0 +1,11 @@
+/Users/denys.semko/Desktop/ShopArticleSystem/src/ShopArticleSystem.SharedKernel/bin/Debug/net10.0/ShopArticleSystem.SharedKernel.deps.json
+/Users/denys.semko/Desktop/ShopArticleSystem/src/ShopArticleSystem.SharedKernel/bin/Debug/net10.0/ShopArticleSystem.SharedKernel.dll
+/Users/denys.semko/Desktop/ShopArticleSystem/src/ShopArticleSystem.SharedKernel/bin/Debug/net10.0/ShopArticleSystem.SharedKernel.pdb
+/Users/denys.semko/Desktop/ShopArticleSystem/src/ShopArticleSystem.SharedKernel/obj/Debug/net10.0/ShopArticleSystem.SharedKernel.GeneratedMSBuildEditorConfig.editorconfig
+/Users/denys.semko/Desktop/ShopArticleSystem/src/ShopArticleSystem.SharedKernel/obj/Debug/net10.0/ShopArticleSystem.SharedKernel.AssemblyInfoInputs.cache
+/Users/denys.semko/Desktop/ShopArticleSystem/src/ShopArticleSystem.SharedKernel/obj/Debug/net10.0/ShopArticleSystem.SharedKernel.AssemblyInfo.cs
+/Users/denys.semko/Desktop/ShopArticleSystem/src/ShopArticleSystem.SharedKernel/obj/Debug/net10.0/ShopArticleSystem.SharedKernel.csproj.CoreCompileInputs.cache
+/Users/denys.semko/Desktop/ShopArticleSystem/src/ShopArticleSystem.SharedKernel/obj/Debug/net10.0/ShopArticleSystem.SharedKernel.dll
+/Users/denys.semko/Desktop/ShopArticleSystem/src/ShopArticleSystem.SharedKernel/obj/Debug/net10.0/refint/ShopArticleSystem.SharedKernel.dll
+/Users/denys.semko/Desktop/ShopArticleSystem/src/ShopArticleSystem.SharedKernel/obj/Debug/net10.0/ShopArticleSystem.SharedKernel.pdb
+/Users/denys.semko/Desktop/ShopArticleSystem/src/ShopArticleSystem.SharedKernel/obj/Debug/net10.0/ref/ShopArticleSystem.SharedKernel.dll

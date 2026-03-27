@@ -1,0 +1,15 @@
+/Users/denys.semko/Desktop/ShopArticleSystem/src/ShopArticleSystem.Domain/bin/Debug/net10.0/ShopArticleSystem.Domain.deps.json
+/Users/denys.semko/Desktop/ShopArticleSystem/src/ShopArticleSystem.Domain/bin/Debug/net10.0/ShopArticleSystem.Domain.dll
+/Users/denys.semko/Desktop/ShopArticleSystem/src/ShopArticleSystem.Domain/bin/Debug/net10.0/ShopArticleSystem.Domain.pdb
+/Users/denys.semko/Desktop/ShopArticleSystem/src/ShopArticleSystem.Domain/bin/Debug/net10.0/ShopArticleSystem.SharedKernel.dll
+/Users/denys.semko/Desktop/ShopArticleSystem/src/ShopArticleSystem.Domain/bin/Debug/net10.0/ShopArticleSystem.SharedKernel.pdb
+/Users/denys.semko/Desktop/ShopArticleSystem/src/ShopArticleSystem.Domain/obj/Debug/net10.0/ShopArticleSystem.Domain.csproj.AssemblyReference.cache
+/Users/denys.semko/Desktop/ShopArticleSystem/src/ShopArticleSystem.Domain/obj/Debug/net10.0/ShopArticleSystem.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/Users/denys.semko/Desktop/ShopArticleSystem/src/ShopArticleSystem.Domain/obj/Debug/net10.0/ShopArticleSystem.Domain.AssemblyInfoInputs.cache
+/Users/denys.semko/Desktop/ShopArticleSystem/src/ShopArticleSystem.Domain/obj/Debug/net10.0/ShopArticleSystem.Domain.AssemblyInfo.cs
+/Users/denys.semko/Desktop/ShopArticleSystem/src/ShopArticleSystem.Domain/obj/Debug/net10.0/ShopArticleSystem.Domain.csproj.CoreCompileInputs.cache
+/Users/denys.semko/Desktop/ShopArticleSystem/src/ShopArticleSystem.Domain/obj/Debug/net10.0/ShopArti.8A7E847A.Up2Date
+/Users/denys.semko/Desktop/ShopArticleSystem/src/ShopArticleSystem.Domain/obj/Debug/net10.0/ShopArticleSystem.Domain.dll
+/Users/denys.semko/Desktop/ShopArticleSystem/src/ShopArticleSystem.Domain/obj/Debug/net10.0/refint/ShopArticleSystem.Domain.dll
+/Users/denys.semko/Desktop/ShopArticleSystem/src/ShopArticleSystem.Domain/obj/Debug/net10.0/ShopArticleSystem.Domain.pdb
+/Users/denys.semko/Desktop/ShopArticleSystem/src/ShopArticleSystem.Domain/obj/Debug/net10.0/ref/ShopArticleSystem.Domain.dll
